@@ -3,7 +3,8 @@ import telebot
 
 TOKEN = os.environ.get("TOKEN")
 
-bot = telebot.TeleBot(TOKEN)
+TOKEN = 8723667539:AAGBC5xZzC4H8w9XT8Pt246GHHyZJHtMrgA
+
 
 @bot.message_handler(commands=['start'])
 def start(message):
